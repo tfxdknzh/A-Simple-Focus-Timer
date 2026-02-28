@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+
+*.db
+
+venv/
+.venv/
+
+*.log
+
+*.tmp/
+tmp/
